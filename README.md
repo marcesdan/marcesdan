@@ -1,5 +1,3 @@
-# Mariano D'Angelo
-
 With 10+ years in software development, I've worked across fintech, industrial manufacturing, e-commerce, citizen services, and other business domains.
 
 I combine Software Engineering principles with a practical approach to build robust and user‑centered solutions, while balancing trade‑offs between delivery speed, reliability, and maintainability (especially under tight deadlines).
